@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.31](https://github.com/phi-ag/run-playwright/compare/v1.1.30...v1.1.31) (2026-12-02)
+
+
+### Miscellaneous Chores
+
+* **deps:** update mcr.microsoft.com/playwright docker tag to v1.65.2 ([6c5483c](https://github.com/phi-ag/run-playwright/commit/6c5483c6d86ed25e80538f84097c80151e4722ab))
+
 ## [1.1.30](https://github.com/phi-ag/run-playwright/compare/v1.1.29...v1.1.30) (2026-11-14)
 
 
