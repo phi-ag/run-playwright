@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.31](https://github.com/phi-ag/run-playwright/compare/v1.1.30...v1.1.31) (2026-12-11)
+
+
+### Miscellaneous Chores
+
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([f207e54](https://github.com/phi-ag/run-playwright/commit/f207e54166fc7efd01211b78f18a965506e03917))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([a8276cf](https://github.com/phi-ag/run-playwright/commit/a8276cfb7d2ea47030cb57b8bbf84c2ee5f12976))
+* **deps:** update mcr.microsoft.com/playwright docker tag to v1.65.2 ([6c5483c](https://github.com/phi-ag/run-playwright/commit/6c5483c6d86ed25e80538f84097c80151e4722ab))
+* **deps:** update mcr.microsoft.com/playwright docker tag to v1.66.0 ([32e3b27](https://github.com/phi-ag/run-playwright/commit/32e3b27eee4cf2afc796561e53efdf14dc9acbbc))
+
 ## [1.1.30](https://github.com/phi-ag/run-playwright/compare/v1.1.29...v1.1.30) (2026-11-14)
 
 
